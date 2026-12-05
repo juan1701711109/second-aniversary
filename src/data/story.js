@@ -48,14 +48,6 @@ export const STORY_SLIDES = [
     caption: 'El primer regalito que me diste en nuestra primera salida juntos'
   },
   {
-    id: 'glamping',
-    type: SLIDE_TYPES.PHOTO,
-    theme: SLIDE_THEMES.ROSE,
-    photo: '/photos/03.jpg',
-    frameShape: PHOTO_FRAME_SHAPES.SQUARE,
-    caption: 'Este glamping lo disfruté muchísimo y me enamoré mucho más de ti'
-  },
-  {
     id: 'moments-and-places',
     type: SLIDE_TYPES.TEXT,
     theme: SLIDE_THEMES.GOLD,
@@ -64,6 +56,14 @@ export const STORY_SLIDES = [
       'Hemos vivido muchos momentos juntos y conocido muchos lugares,',
       'pero son pocos para todo lo que quiero vivir a tu lado.'
     ]
+  },
+  {
+    id: 'glamping',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.ROSE,
+    photo: '/photos/03.jpg',
+    frameShape: PHOTO_FRAME_SHAPES.SQUARE,
+    caption: 'Este glamping lo disfruté muchísimo y me enamoré mucho más de ti'
   },
   {
     id: 'favorite-photo',
