@@ -140,6 +140,13 @@ export const STORY_SLIDES = [
     caption: 'Yendo a Murillo con mi amor hermoso'
   },
   {
+    id: 'san-felix-again',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.NIGHT,
+    photos: ['/photos/san-felix-bird.jpg', '/photos/san-felix-night.jpg'],
+    caption: 'Otra vez los dos junticos en San Felix ❤️'
+  },
+  {
     id: 'flight',
     type: SLIDE_TYPES.PHOTO_COLLAGE,
     theme: SLIDE_THEMES.SUNSET,
