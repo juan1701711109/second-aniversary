@@ -153,6 +153,19 @@ export const STORY_SLIDES = [
       'Desde que me contaste qu eno conocías el mar, quería llevarte y regalarte esa experiencia, tambien la de volar en avion 😨'
   },
   {
+    id: 'cartagena',
+    type: SLIDE_TYPES.PHOTO_COLLAGE,
+    theme: SLIDE_THEMES.OCEAN,
+    duration: 9000,
+    columns: [
+      ['/photos/cartagena-walls.jpg', '/photos/cartagena-clock-tower.jpg', '/photos/cartagena-beach.jpg'],
+      ['/photos/cartagena-arcade.jpg', '/photos/cartagena-boat.jpg'],
+      ['/photos/cartagena-sunset.jpg', '/photos/cartagena-balcony.jpg']
+    ],
+    caption: 'Días unicos junto al amor de mi vida en Cartagena',
+    subtitle: '(Hay que volver)'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
