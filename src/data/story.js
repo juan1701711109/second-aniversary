@@ -124,6 +124,14 @@ export const STORY_SLIDES = [
       'tantos momentos tan especiales en tan poco tiempo, no me voy a cansar nunca de agradecerte por lo feliz que me haces y lo bonitos que haces mis dias TE AMO MUCHO'
   },
   {
+    id: 'magic-fireworks',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.NIGHT,
+    photo: '/photos/magic-fireworks.jpg',
+    frameShape: PHOTO_FRAME_SHAPES.WIDE,
+    caption: 'Uno de tantos momentos magicos junto a ti'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
