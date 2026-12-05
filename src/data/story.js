@@ -150,7 +150,7 @@ export const STORY_SLIDES = [
     ],
     caption: 'Rumbo a nuestra aventura más linda y especial juntos',
     subtitle:
-      'Desde que me contaste qu eno conocías el mar, quería llevarte y regalarte esa experiencia, tambien la de volar en avion 😨'
+      'Desde que me contaste que no conocías el mar, quería llevarte y regalarte esa experiencia, tambien la de volar en avion 😨'
   },
   {
     id: 'cartagena',
