@@ -132,6 +132,14 @@ export const STORY_SLIDES = [
     caption: 'Uno de tantos momentos magicos junto a ti'
   },
   {
+    id: 'murillo',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.OCEAN,
+    photo: '/photos/murillo.jpg',
+    frameShape: PHOTO_FRAME_SHAPES.WIDE,
+    caption: 'Yendo a Murillo con mi amor hermoso'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
