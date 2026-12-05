@@ -247,8 +247,8 @@ export const STORY_SLIDES = [
     title: 'Nuestra proxima chocoaventura',
     hint: 'Rasca con el dedo para descubrirlo 👆',
     prize: {
-      emoji: '✈️',
-      label: 'Escribe aquí el destino',
+      emoji: '⛺',
+      label: 'Glamping en guatapé',
       caption: 'Prepara las maletas 🧳'
     },
     actionLabel: 'Volver a verlo'
