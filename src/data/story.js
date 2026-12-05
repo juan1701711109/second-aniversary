@@ -88,6 +88,14 @@ export const STORY_SLIDES = [
     caption: 'Otro glampinsito, el pior de todos jaja'
   },
   {
+    id: 'chipre-sunsets',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.SUNSET,
+    photos: ['/photos/chipre-sunset-selfie.jpg', '/photos/chipre-sunset-sky.jpg'],
+    caption: 'Una de nuestras tantas idas a Chipre a ver atardeceres,',
+    subtitle: 'nunca me cansare de esto ❤️'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
