@@ -58,28 +58,20 @@ export const STORY_SLIDES = [
     ]
   },
   {
-    id: 'official-day-room',
-    type: SLIDE_TYPES.PHOTO,
-    theme: SLIDE_THEMES.NIGHT,
-    photo: '/photos/room-hearts.jpg',
-    frameShape: PHOTO_FRAME_SHAPES.WIDE,
-    caption: 'El día que se oficializó todo'
-  },
-  {
-    id: 'official-day-selfie',
-    type: SLIDE_TYPES.PHOTO,
-    theme: SLIDE_THEMES.SUNSET,
-    photo: '/photos/selfie-hearts.jpg',
-    frameShape: PHOTO_FRAME_SHAPES.SQUARE,
-    caption: 'Ese día estaba muy nervioso'
-  },
-  {
     id: 'glamping',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
     photo: '/photos/03.jpg',
     frameShape: PHOTO_FRAME_SHAPES.SQUARE,
     caption: 'Este glamping lo disfruté muchísimo y me enamoré mucho más de ti'
+  },
+  {
+    id: 'official-day',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.NIGHT,
+    photos: ['/photos/room-hearts.jpg', '/photos/selfie-hearts.jpg'],
+    caption: 'El día que se oficializó todo',
+    subtitle: 'Ese día estaba muy nervioso'
   },
   {
     id: 'favorite-photo',
