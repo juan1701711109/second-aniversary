@@ -1,0 +1,133 @@
+<template>
+  <div class="slide photo-slide">
+    <div class="photo-slide__frame">
+      <img
+        v-if="!hasImageFailed"
+        class="photo-slide__image"
+        :src="slide.photo"
+        :alt="slide.caption"
+        draggable="false"
+        @error="markImageAsFailed"
+      />
+      <div v-else class="photo-slide__placeholder">📷</div>
+    </div>
+
+    <div class="photo-slide__text">
+      <p class="photo-slide__eyebrow">{{ slide.eyebrow }}</p>
+      <h2 class="photo-slide__caption">{{ slide.caption }}</h2>
+      <p class="photo-slide__date">{{ slide.date }}</p>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+
+defineProps({
+  slide: {
+    type: Object,
+    required: true
+  }
+})
+
+const hasImageFailed = ref(false)
+
+const markImageAsFailed = () => {
+  hasImageFailed.value = true
+}
+</script>
+
+<style scoped>
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  padding: calc(var(--safe-top) + 40px) 24px calc(var(--safe-bottom) + 40px);
+}
+
+.photo-slide__frame {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 22px;
+  background: rgba(0, 0, 0, 0.25);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  transform: rotate(-2deg);
+  animation: frame-in 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+.photo-slide__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: slow-zoom 8s ease-out forwards;
+}
+
+.photo-slide__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 4rem;
+}
+
+.photo-slide__text {
+  animation: rise-in 0.8s 0.4s ease-out both;
+}
+
+.photo-slide__eyebrow {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.photo-slide__caption {
+  margin-top: 8px;
+  font-size: 1.7rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.photo-slide__date {
+  margin-top: 8px;
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+}
+
+@keyframes frame-in {
+  from {
+    opacity: 0;
+    transform: rotate(-8deg) scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-2deg) scale(1);
+  }
+}
+
+@keyframes slow-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>

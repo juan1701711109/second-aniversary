@@ -1,0 +1,9 @@
+export const DEFAULT_SLIDE_DURATION_MS = 6500
+export const TAP_MAX_DURATION_MS = 250
+export const TAP_MAX_MOVE_PX = 12
+export const PREVIOUS_ZONE_RATIO = 0.3
+export const COUNT_UP_DURATION_MS = 1800
+export const MESSAGE_STAGGER_MS = 900
+export const MESSAGE_FIRST_DELAY_MS = 500
+export const MILLISECONDS_PER_DAY = 24 * 60 * 60 * 1000
+export const NUMBER_LOCALE = 'es'

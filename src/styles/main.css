@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font-main: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --color-text: #ffffff;
+  --color-text-soft: rgba(255, 255, 255, 0.78);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  background: #0b0212;
+  color: var(--color-text);
+  font-family: var(--font-main);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.theme-rose {
+  --bg-from: #ff5f8d;
+  --bg-to: #7a1f5c;
+  --accent: #ffd1e0;
+}
+
+.theme-night {
+  --bg-from: #2b1055;
+  --bg-to: #0b0212;
+  --accent: #c9a7ff;
+}
+
+.theme-sunset {
+  --bg-from: #ff8a5c;
+  --bg-to: #b02a6b;
+  --accent: #ffe2c7;
+}
+
+.theme-ocean {
+  --bg-from: #1fb6c9;
+  --bg-to: #1b2a7a;
+  --accent: #c8f3f8;
+}
+
+.theme-gold {
+  --bg-from: #f7b733;
+  --bg-to: #a8431a;
+  --accent: #fff1c4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
