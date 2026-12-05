@@ -74,6 +74,13 @@ export const STORY_SLIDES = [
     subtitle: 'Ese día taba muy nervioso'
   },
   {
+    id: 'new-year-lights',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.GOLD,
+    photo: '/photos/new-year-lights.jpg',
+    caption: 'Nuestro primer Año nuevo juntos y viendo las lucesitas en Medellin'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
