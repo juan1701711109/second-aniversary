@@ -125,6 +125,13 @@ export const STORY_SLIDES = [
     subtitle: 'de los momentos mas especiales en mi vida'
   },
   {
+    id: 'san-felix-concert',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.GOLD,
+    photos: ['/photos/san-felix-hat.jpg', '/photos/san-felix-hug.jpg'],
+    caption: 'Cuando me llevaste a conocer San Felix y bailamos juntos en el concierto jaja ❤️'
+  },
+  {
     id: 'picnic',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.NIGHT,
