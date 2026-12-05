@@ -32,9 +32,8 @@ export const STORY_SLIDES = [
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.SUNSET,
     photo: '/photos/01.jpg',
-    eyebrow: 'Donde todo empezó',
-    caption: 'Nuestra primera foto juntos',
-    date: 'Diciembre 2024'
+    eyebrow: 'Donde todo comenzó',
+    caption: 'Nuestra primera chocoaventura'
   },
   {
     id: 'first-messages',
