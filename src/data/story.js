@@ -96,6 +96,15 @@ export const STORY_SLIDES = [
     subtitle: 'nunca me cansare de esto ❤️'
   },
   {
+    id: 'birthdays',
+    type: SLIDE_TYPES.PHOTO_COLLAGE,
+    theme: SLIDE_THEMES.GOLD,
+    columns: [['/photos/birthday-friends.jpg'], ['/photos/birthday-dinner.jpg']],
+    banner: '/photos/birthday-glamping-voucher.jpg',
+    caption:
+      'Guardo en un rincón muy especial de mi corazón los cumpleaños que me has celebrado incluso siendo amigos'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,

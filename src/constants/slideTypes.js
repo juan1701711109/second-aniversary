@@ -2,6 +2,7 @@ export const SLIDE_TYPES = Object.freeze({
   INTRO: 'intro',
   PHOTO: 'photo',
   PHOTO_PAIR: 'photoPair',
+  PHOTO_COLLAGE: 'photoCollage',
   MESSAGES: 'messages',
   STAT: 'stat',
   TEXT: 'text',
