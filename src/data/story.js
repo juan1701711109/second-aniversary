@@ -1,9 +1,4 @@
-import {
-  MESSAGE_AUTHORS,
-  PHOTO_FRAME_SHAPES,
-  SLIDE_THEMES,
-  SLIDE_TYPES
-} from '../constants/slideTypes'
+import { PHOTO_FRAME_SHAPES, SLIDE_THEMES, SLIDE_TYPES } from '../constants/slideTypes'
 import { getDaysBetween } from '../utils/dateUtils'
 
 export const RELATIONSHIP_START_DATE = new Date('2024-12-05T00:00:00')
@@ -223,26 +218,6 @@ export const STORY_SLIDES = [
     theme: SLIDE_THEMES.ROSE,
     photos: ['/photos/castle.jpg', '/photos/castle-viewpoint-kiss.jpg'],
     caption: 'De chocoaventura en un castillo'
-  },
-  {
-    id: 'favorite-photo',
-    type: SLIDE_TYPES.PHOTO,
-    theme: SLIDE_THEMES.ROSE,
-    photo: '/photos/04.jpg',
-    eyebrow: 'Mi favorita',
-    caption: 'Ese día no quería que terminara'
-  },
-  {
-    id: 'favorite-messages',
-    type: SLIDE_TYPES.MESSAGES,
-    theme: SLIDE_THEMES.NIGHT,
-    eyebrow: 'Mensajes que guardo',
-    messages: [
-      { author: MESSAGE_AUTHORS.ME, text: 'Gracias por estar siempre' },
-      { author: MESSAGE_AUTHORS.PARTNER, text: 'Contigo todo es más fácil' },
-      { author: MESSAGE_AUTHORS.ME, text: 'Te amo ❤️' },
-      { author: MESSAGE_AUTHORS.PARTNER, text: 'Yo más' }
-    ]
   },
   {
     id: 'outro',
