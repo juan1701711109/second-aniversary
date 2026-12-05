@@ -180,6 +180,13 @@ export const STORY_SLIDES = [
     caption: 'Mención Honorifica al rey de los Gallinazos'
   },
   {
+    id: 'castle',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.ROSE,
+    photos: ['/photos/castle.jpg', '/photos/castle-viewpoint-kiss.jpg'],
+    caption: 'De chocoaventura en un castillo'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
