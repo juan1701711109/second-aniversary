@@ -200,6 +200,17 @@ export const STORY_SLIDES = [
     caption: 'Mención Honorifica al rey de los Gallinazos'
   },
   {
+    id: 'graduation',
+    type: SLIDE_TYPES.PHOTO_COLLAGE,
+    theme: SLIDE_THEMES.SUNSET,
+    columns: [
+      ['/photos/graduation-diploma.jpg'],
+      ['/photos/graduation-hug.jpg', '/photos/graduation-selfie.jpg']
+    ],
+    caption: 'Acompañandote en tu gran logro,',
+    subtitle: 'No sabes lo orgullosos que me sentía ese día'
+  },
+  {
     id: 'castle',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.ROSE,
