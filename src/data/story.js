@@ -36,6 +36,13 @@ export const STORY_SLIDES = [
     caption: 'Nuestra primera chocoaventura'
   },
   {
+    id: 'first-gift',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.OCEAN,
+    photo: '/photos/02.jpg',
+    caption: 'El primer regalito que me diste en nuestra primera salida juntos'
+  },
+  {
     id: 'moments-and-places',
     type: SLIDE_TYPES.TEXT,
     theme: SLIDE_THEMES.GOLD,
@@ -49,10 +56,9 @@ export const STORY_SLIDES = [
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
-    photo: '/photos/02.jpg',
+    photo: '/photos/03.jpg',
     eyebrow: 'Mi favorita',
-    caption: 'Ese día no quería que terminara',
-    date: 'Verano 2025'
+    caption: 'Ese día no quería que terminara'
   },
   {
     id: 'favorite-messages',

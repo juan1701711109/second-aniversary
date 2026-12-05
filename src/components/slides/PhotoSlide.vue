@@ -13,7 +13,7 @@
     </div>
 
     <div class="photo-slide__text">
-      <p class="photo-slide__eyebrow">{{ slide.eyebrow }}</p>
+      <p v-if="slide.eyebrow" class="photo-slide__eyebrow">{{ slide.eyebrow }}</p>
       <h2 class="photo-slide__caption">{{ slide.caption }}</h2>
       <p v-if="slide.date" class="photo-slide__date">{{ slide.date }}</p>
     </div>
