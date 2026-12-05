@@ -81,6 +81,13 @@ export const STORY_SLIDES = [
     caption: 'Nuestro primer Año nuevo juntos y viendo las lucesitas en Medellin'
   },
   {
+    id: 'second-glamping',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.OCEAN,
+    photos: ['/photos/glamping-2-selfie.jpg', '/photos/glamping-2-breakfast.jpg'],
+    caption: 'Otro glampinsito, el pior de todos jaja'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
