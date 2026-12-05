@@ -105,6 +105,26 @@ export const STORY_SLIDES = [
       'Guardo en un rincón muy especial de mi corazón los cumpleaños que me has celebrado incluso siendo amigos'
   },
   {
+    id: 'norcasia',
+    type: SLIDE_TYPES.PHOTO_COLLAGE,
+    theme: SLIDE_THEMES.OCEAN,
+    duration: 9000,
+    columns: [
+      [
+        '/photos/norcasia-waterfall-selfie.jpg',
+        '/photos/norcasia-forest-kiss.jpg',
+        '/photos/norcasia-viewpoint.jpg'
+      ],
+      [
+        '/photos/norcasia-waterfall.jpg',
+        '/photos/norcasia-river.jpg',
+        '/photos/norcasia-sign.jpg'
+      ]
+    ],
+    caption: 'Nueestro primer viajesito a Norcasia,',
+    subtitle: 'de los momentos mas especiales en mi vida'
+  },
+  {
     id: 'picnic',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.NIGHT,
