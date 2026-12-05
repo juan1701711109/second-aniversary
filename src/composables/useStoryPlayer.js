@@ -24,7 +24,7 @@ export const useStoryPlayer = (slides) => {
     if (isOutOfRange) return
 
     currentIndex.value = index
-    resetProgress()
+    progress.value = index === lastIndex.value ? 1 : 0
   }
 
   const next = () => {

@@ -82,7 +82,20 @@ export const STORY_SLIDES = [
     type: SLIDE_TYPES.OUTRO,
     theme: SLIDE_THEMES.SUNSET,
     title: 'Feliz aniversario',
-    text: 'Gracias por estos dos años. Vamos por muchos más.',
+    text: 'Gracias por estos dos años. Vamos por muchos más.'
+  },
+  {
+    id: 'next-destination',
+    type: SLIDE_TYPES.SCRATCH,
+    theme: SLIDE_THEMES.NIGHT,
+    eyebrow: 'Una última sorpresa',
+    title: 'Nuestro próximo destino',
+    hint: 'Rasca con el dedo para descubrirlo 👆',
+    prize: {
+      emoji: '✈️',
+      label: 'Escribe aquí el destino',
+      caption: 'Prepara las maletas 🧳'
+    },
     actionLabel: 'Volver a verlo'
   }
 ]

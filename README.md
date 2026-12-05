@@ -18,7 +18,10 @@ Todo el contenido vive en [src/data/story.js](src/data/story.js). Cada elemento 
 | `stat` | Número animado | `eyebrow`, `value`, `unit`, `caption` |
 | `photo` | Foto con texto | `photo`, `eyebrow`, `caption`, `date` |
 | `messages` | Chat con burbujas | `eyebrow`, `messages[{ author, text }]` |
-| `outro` | Cierre | `title`, `text`, `actionLabel` |
+| `outro` | Cierre | `title`, `text` |
+| `scratch` | Raspa y gana (última slide, no avanza sola) | `eyebrow`, `title`, `hint`, `prize{ emoji, label, caption }`, `actionLabel` |
+
+Para cambiar el destino sorpresa, edita `prize.label` en la slide `next-destination` de [src/data/story.js](src/data/story.js).
 
 - Cambia `RELATIONSHIP_START_DATE` para que el contador de días sea el real.
 - Guarda las fotos en `public/photos/` y referéncialas como `/photos/01.jpg`.

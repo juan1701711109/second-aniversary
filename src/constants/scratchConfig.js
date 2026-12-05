@@ -1,0 +1,9 @@
+export const SCRATCH_BRUSH_RADIUS_PX = 26
+export const SCRATCH_REVEAL_THRESHOLD = 0.5
+export const SCRATCH_SAMPLE_STEP = 16
+export const SCRATCH_CHECK_EVERY_MOVES = 10
+export const SCRATCH_CLEARED_ALPHA_LIMIT = 128
+export const SCRATCH_COVER_COLORS = Object.freeze(['#e9e9f2', '#a7a7bd', '#dcdcea'])
+export const SCRATCH_COVER_TEXT = 'RASCA AQUÍ'
+export const SCRATCH_COVER_TEXT_COLOR = 'rgba(60, 40, 90, 0.55)'
+export const SCRATCH_COVER_SPARKLE_COUNT = 140

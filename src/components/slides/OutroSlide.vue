@@ -3,30 +3,16 @@
     <h2 class="outro-slide__title">{{ slide.title }}</h2>
     <p class="outro-slide__text">{{ slide.text }}</p>
     <p class="outro-slide__hearts" aria-hidden="true">❤️</p>
-
-    <button
-      class="outro-slide__action"
-      type="button"
-      @pointerdown.stop
-      @pointerup.stop
-      @click="emit(SLIDE_EVENTS.RESTART)"
-    >
-      {{ slide.actionLabel }}
-    </button>
   </div>
 </template>
 
 <script setup>
-import { SLIDE_EVENTS } from '../../constants/events'
-
 defineProps({
   slide: {
     type: Object,
     required: true
   }
 })
-
-const emit = defineEmits([SLIDE_EVENTS.RESTART])
 </script>
 
 <style scoped>
@@ -60,21 +46,6 @@ const emit = defineEmits([SLIDE_EVENTS.RESTART])
   margin-top: 28px;
   font-size: 3.5rem;
   animation: heartbeat 1.2s 0.8s ease-in-out infinite;
-}
-
-.outro-slide__action {
-  margin-top: 36px;
-  padding: 14px 28px;
-  border: 2px solid #ffffff;
-  border-radius: 999px;
-  background: transparent;
-  font-weight: 700;
-  cursor: pointer;
-  animation: rise-in 0.8s 1s ease-out both;
-}
-
-.outro-slide__action:active {
-  background: rgba(255, 255, 255, 0.2);
 }
 
 @keyframes heartbeat {
