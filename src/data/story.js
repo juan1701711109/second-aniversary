@@ -173,6 +173,13 @@ export const STORY_SLIDES = [
     subtitle: '(Hay que volver)'
   },
   {
+    id: 'king-vulture',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.GOLD,
+    photo: '/photos/king-vulture.jpg',
+    caption: 'Mención Honorifica al rey de los Gallinazos'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
