@@ -36,17 +36,6 @@ export const STORY_SLIDES = [
     caption: 'Nuestra primera chocoaventura'
   },
   {
-    id: 'first-messages',
-    type: SLIDE_TYPES.MESSAGES,
-    theme: SLIDE_THEMES.OCEAN,
-    eyebrow: 'Los primeros mensajes',
-    messages: [
-      { author: MESSAGE_AUTHORS.PARTNER, text: 'Hola, ¿ya llegaste?' },
-      { author: MESSAGE_AUTHORS.ME, text: 'Sí, y no puedo dejar de sonreír' },
-      { author: MESSAGE_AUTHORS.PARTNER, text: 'Yo tampoco 🙈' }
-    ]
-  },
-  {
     id: 'trips',
     type: SLIDE_TYPES.STAT,
     theme: SLIDE_THEMES.GOLD,
