@@ -141,11 +141,13 @@ export const STORY_SLIDES = [
   },
   {
     id: 'flight',
-    type: SLIDE_TYPES.PHOTO,
+    type: SLIDE_TYPES.PHOTO_COLLAGE,
     theme: SLIDE_THEMES.SUNSET,
     duration: 9000,
-    photo: '/photos/flight.jpg',
-    frameShape: PHOTO_FRAME_SHAPES.SQUARE,
+    columns: [
+      ['/photos/flight.jpg', '/photos/flight-airport.jpg'],
+      ['/photos/flight-window.jpg']
+    ],
     caption: 'Rumbo a nuestra aventura más linda y especial juntos',
     subtitle:
       'Desde que me contaste qu eno conocías el mar, quería llevarte y regalarte esa experiencia, tambien la de volar en avion 😨'
