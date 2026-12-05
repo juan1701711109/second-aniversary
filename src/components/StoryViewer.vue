@@ -40,6 +40,7 @@ import { SLIDE_COMPONENTS } from '../constants/slideComponents'
 import { MUSIC_TOGGLE_EVENTS, SLIDE_EVENTS, STORY_VIEWER_EVENTS } from '../constants/events'
 import { useStoryPlayer } from '../composables/useStoryPlayer'
 import { useTapGestures } from '../composables/useTapGestures'
+import { useImagePreloader } from '../composables/useImagePreloader'
 
 const props = defineProps({
   slides: {
@@ -63,6 +64,8 @@ const musicToggleEvent = MUSIC_TOGGLE_EVENTS.TOGGLE
 
 const { currentIndex, currentSlide, progress, next, previous, restart, pause, resume } =
   useStoryPlayer(props.slides)
+
+useImagePreloader(props.slides, currentIndex)
 
 const { handlePointerDown, handlePointerUp, handlePointerCancel } = useTapGestures({
   onPrevious: previous,

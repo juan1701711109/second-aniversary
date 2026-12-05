@@ -31,7 +31,7 @@ export const STORY_SLIDES = [
     id: 'first-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.SUNSET,
-    photo: '/photos/01.jpg',
+    photo: '/photos/01.webp',
     eyebrow: 'Donde todo comenzó',
     caption: 'Nuestra primera chocoaventura'
   },
@@ -39,7 +39,7 @@ export const STORY_SLIDES = [
     id: 'first-gift',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.OCEAN,
-    photo: '/photos/02.jpg',
+    photo: '/photos/02.webp',
     caption: 'El primer regalito que me diste en nuestra primera salida juntos'
   },
   {
@@ -56,7 +56,7 @@ export const STORY_SLIDES = [
     id: 'glamping',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
-    photo: '/photos/03.jpg',
+    photo: '/photos/03.webp',
     frameShape: PHOTO_FRAME_SHAPES.SQUARE,
     caption: 'Este glamping lo disfruté muchísimo y me enamoré mucho más de ti'
   },
@@ -64,7 +64,7 @@ export const STORY_SLIDES = [
     id: 'official-day',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.NIGHT,
-    photos: ['/photos/room-hearts.jpg', '/photos/selfie-hearts.jpg'],
+    photos: ['/photos/room-hearts.webp', '/photos/selfie-hearts.webp'],
     caption: 'El día que se oficializó todo',
     subtitle: 'Ese día taba muy nervioso'
   },
@@ -72,21 +72,21 @@ export const STORY_SLIDES = [
     id: 'new-year-lights',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.GOLD,
-    photo: '/photos/new-year-lights.jpg',
+    photo: '/photos/new-year-lights.webp',
     caption: 'Nuestro primer Año nuevo juntos y viendo las lucesitas en Medellin'
   },
   {
     id: 'second-glamping',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.OCEAN,
-    photos: ['/photos/glamping-2-selfie.jpg', '/photos/glamping-2-breakfast.jpg'],
+    photos: ['/photos/glamping-2-selfie.webp', '/photos/glamping-2-breakfast.webp'],
     caption: 'Otro glampinsito, el pior de todos jaja'
   },
   {
     id: 'chipre-sunsets',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.SUNSET,
-    photos: ['/photos/chipre-sunset-selfie.jpg', '/photos/chipre-sunset-sky.jpg'],
+    photos: ['/photos/chipre-sunset-selfie.webp', '/photos/chipre-sunset-sky.webp'],
     caption: 'Una de nuestras tantas idas a Chipre a ver atardeceres,',
     subtitle: 'nunca me cansare de esto ❤️'
   },
@@ -94,8 +94,8 @@ export const STORY_SLIDES = [
     id: 'birthdays',
     type: SLIDE_TYPES.PHOTO_COLLAGE,
     theme: SLIDE_THEMES.GOLD,
-    columns: [['/photos/birthday-friends.jpg'], ['/photos/birthday-dinner.jpg']],
-    banner: '/photos/birthday-glamping-voucher.jpg',
+    columns: [['/photos/birthday-friends.webp'], ['/photos/birthday-dinner.webp']],
+    banner: '/photos/birthday-glamping-voucher.webp',
     caption:
       'Guardo en un rincón muy especial de mi corazón los cumpleaños que me has celebrado incluso siendo amigos'
   },
@@ -106,14 +106,14 @@ export const STORY_SLIDES = [
     duration: 9000,
     columns: [
       [
-        '/photos/norcasia-waterfall-selfie.jpg',
-        '/photos/norcasia-forest-kiss.jpg',
-        '/photos/norcasia-viewpoint.jpg'
+        '/photos/norcasia-waterfall-selfie.webp',
+        '/photos/norcasia-forest-kiss.webp',
+        '/photos/norcasia-viewpoint.webp'
       ],
       [
-        '/photos/norcasia-waterfall.jpg',
-        '/photos/norcasia-river.jpg',
-        '/photos/norcasia-sign.jpg'
+        '/photos/norcasia-waterfall.webp',
+        '/photos/norcasia-river.webp',
+        '/photos/norcasia-sign.webp'
       ]
     ],
     caption: 'Nueestro primer viajesito a Norcasia,',
@@ -123,14 +123,14 @@ export const STORY_SLIDES = [
     id: 'san-felix-concert',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.GOLD,
-    photos: ['/photos/san-felix-hat.jpg', '/photos/san-felix-hug.jpg'],
+    photos: ['/photos/san-felix-hat.webp', '/photos/san-felix-hug.webp'],
     caption: 'Cuando me llevaste a conocer San Felix y bailamos juntos en el concierto jaja ❤️'
   },
   {
     id: 'picnic',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.NIGHT,
-    photos: ['/photos/picnic-card.jpg', '/photos/picnic-view.jpg'],
+    photos: ['/photos/picnic-card.webp', '/photos/picnic-view.webp'],
     caption: 'Acá me diste una sorpresa muy linda con el picnic, lo disfuté demasiado y vimos un ovni 🛸',
     subtitle: '(También fue cuando pensé por primera vez en conseguir carrito para nuestras aventuras)'
   },
@@ -139,7 +139,7 @@ export const STORY_SLIDES = [
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
     duration: 9000,
-    photo: '/photos/our-love-story.jpg',
+    photo: '/photos/our-love-story.webp',
     frameShape: PHOTO_FRAME_SHAPES.FIT,
     caption: 'Nuestro primer añito,',
     subtitle:
@@ -149,7 +149,7 @@ export const STORY_SLIDES = [
     id: 'magic-fireworks',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.NIGHT,
-    photo: '/photos/magic-fireworks.jpg',
+    photo: '/photos/magic-fireworks.webp',
     frameShape: PHOTO_FRAME_SHAPES.WIDE,
     caption: 'Uno de tantos momentos magicos junto a ti'
   },
@@ -157,7 +157,7 @@ export const STORY_SLIDES = [
     id: 'murillo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.OCEAN,
-    photo: '/photos/murillo.jpg',
+    photo: '/photos/murillo.webp',
     frameShape: PHOTO_FRAME_SHAPES.WIDE,
     caption: 'Yendo a Murillo con mi amor hermoso'
   },
@@ -165,7 +165,7 @@ export const STORY_SLIDES = [
     id: 'san-felix-again',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.NIGHT,
-    photos: ['/photos/san-felix-bird.jpg', '/photos/san-felix-night.jpg'],
+    photos: ['/photos/san-felix-bird.webp', '/photos/san-felix-night.webp'],
     caption: 'Otra vez los dos junticos en San Felix ❤️'
   },
   {
@@ -174,8 +174,8 @@ export const STORY_SLIDES = [
     theme: SLIDE_THEMES.SUNSET,
     duration: 9000,
     columns: [
-      ['/photos/flight.jpg', '/photos/flight-airport.jpg'],
-      ['/photos/flight-window.jpg']
+      ['/photos/flight.webp', '/photos/flight-airport.webp'],
+      ['/photos/flight-window.webp']
     ],
     caption: 'Rumbo a nuestra aventura más linda y especial juntos',
     subtitle:
@@ -187,9 +187,9 @@ export const STORY_SLIDES = [
     theme: SLIDE_THEMES.OCEAN,
     duration: 9000,
     columns: [
-      ['/photos/cartagena-walls.jpg', '/photos/cartagena-clock-tower.jpg', '/photos/cartagena-beach.jpg'],
-      ['/photos/cartagena-arcade.jpg', '/photos/cartagena-boat.jpg'],
-      ['/photos/cartagena-sunset.jpg', '/photos/cartagena-balcony.jpg']
+      ['/photos/cartagena-walls.webp', '/photos/cartagena-clock-tower.webp', '/photos/cartagena-beach.webp'],
+      ['/photos/cartagena-arcade.webp', '/photos/cartagena-boat.webp'],
+      ['/photos/cartagena-sunset.webp', '/photos/cartagena-balcony.webp']
     ],
     caption: 'Días unicos junto al amor de mi vida en Cartagena',
     subtitle: '(Hay que volver)'
@@ -198,7 +198,7 @@ export const STORY_SLIDES = [
     id: 'king-vulture',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.GOLD,
-    photo: '/photos/king-vulture.jpg',
+    photo: '/photos/king-vulture.webp',
     caption: 'Mención Honorifica al rey de los Gallinazos'
   },
   {
@@ -206,8 +206,8 @@ export const STORY_SLIDES = [
     type: SLIDE_TYPES.PHOTO_COLLAGE,
     theme: SLIDE_THEMES.SUNSET,
     columns: [
-      ['/photos/graduation-diploma.jpg'],
-      ['/photos/graduation-hug.jpg', '/photos/graduation-selfie.jpg']
+      ['/photos/graduation-diploma.webp'],
+      ['/photos/graduation-hug.webp', '/photos/graduation-selfie.webp']
     ],
     caption: 'Acompañandote en tu gran logro,',
     subtitle: 'No sabes lo orgullosos que me sentía ese día'
@@ -216,7 +216,7 @@ export const STORY_SLIDES = [
     id: 'castle',
     type: SLIDE_TYPES.PHOTO_PAIR,
     theme: SLIDE_THEMES.ROSE,
-    photos: ['/photos/castle.jpg', '/photos/castle-viewpoint-kiss.jpg'],
+    photos: ['/photos/castle.webp', '/photos/castle-viewpoint-kiss.webp'],
     caption: 'De chocoaventura en un castillo'
   },
   {

@@ -24,7 +24,7 @@ Todo el contenido vive en [src/data/story.js](src/data/story.js). Cada elemento 
 Para cambiar el destino sorpresa, edita `prize.label` en la slide `next-destination` de [src/data/story.js](src/data/story.js).
 
 - Cambia `RELATIONSHIP_START_DATE` para que el contador de días sea el real.
-- Guarda las fotos en `public/photos/` y referéncialas como `/photos/01.jpg`.
+- Guarda las fotos en `public/photos/` y referéncialas como `/photos/01.webp`. Usa WebP de máximo ~1080 px de ancho para que carguen rápido.
 - Optimiza las fotos antes de subirlas (ancho máximo ~1200px, formato JPG o WebP) para que carguen rápido en datos móviles.
 - Cada slide acepta `theme` (`rose`, `night`, `sunset`, `ocean`, `gold`) y `duration` en milisegundos.
 

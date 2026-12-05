@@ -9,3 +9,4 @@ export const TEXT_LINE_STAGGER_MS = 1600
 export const TEXT_FIRST_DELAY_MS = 400
 export const MILLISECONDS_PER_DAY = 24 * 60 * 60 * 1000
 export const NUMBER_LOCALE = 'es'
+export const PRELOAD_LOOKAHEAD_SLIDES = 3
