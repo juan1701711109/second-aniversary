@@ -9,7 +9,7 @@ import { getDaysBetween } from '../utils/dateUtils'
 export const RELATIONSHIP_START_DATE = new Date('2024-12-05T00:00:00')
 
 export const START_SCREEN_CONTENT = {
-  eyebrow: 'Nuestro Rewind',
+  eyebrow: 'Un recorrido por',
   title: 'Dos años de nosotros',
   hint: 'Sube el volumen y toca para empezar 🎧'
 }
@@ -19,7 +19,7 @@ export const STORY_SLIDES = [
     id: 'intro',
     type: SLIDE_TYPES.INTRO,
     theme: SLIDE_THEMES.NIGHT,
-    eyebrow: 'Nuestro Rewind',
+    eyebrow: 'Un recorrido por',
     title: 'Dos años de nosotros',
     subtitle: 'Toca para avanzar. Mantén presionado para pausar.'
   },
