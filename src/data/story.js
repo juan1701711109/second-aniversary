@@ -71,7 +71,7 @@ export const STORY_SLIDES = [
     theme: SLIDE_THEMES.NIGHT,
     photos: ['/photos/room-hearts.jpg', '/photos/selfie-hearts.jpg'],
     caption: 'El día que se oficializó todo',
-    subtitle: 'Ese día estaba muy nervioso'
+    subtitle: 'Ese día taba muy nervioso'
   },
   {
     id: 'favorite-photo',
