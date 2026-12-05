@@ -1,4 +1,9 @@
-import { MESSAGE_AUTHORS, SLIDE_THEMES, SLIDE_TYPES } from '../constants/slideTypes'
+import {
+  MESSAGE_AUTHORS,
+  PHOTO_FRAME_SHAPES,
+  SLIDE_THEMES,
+  SLIDE_TYPES
+} from '../constants/slideTypes'
 import { getDaysBetween } from '../utils/dateUtils'
 
 export const RELATIONSHIP_START_DATE = new Date('2024-12-05T00:00:00')
@@ -43,6 +48,14 @@ export const STORY_SLIDES = [
     caption: 'El primer regalito que me diste en nuestra primera salida juntos'
   },
   {
+    id: 'glamping',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.ROSE,
+    photo: '/photos/03.jpg',
+    frameShape: PHOTO_FRAME_SHAPES.SQUARE,
+    caption: 'Este glamping lo disfruté muchísimo y me enamoré mucho más de ti'
+  },
+  {
     id: 'moments-and-places',
     type: SLIDE_TYPES.TEXT,
     theme: SLIDE_THEMES.GOLD,
@@ -56,7 +69,7 @@ export const STORY_SLIDES = [
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
-    photo: '/photos/03.jpg',
+    photo: '/photos/04.jpg',
     eyebrow: 'Mi favorita',
     caption: 'Ese día no quería que terminara'
   },

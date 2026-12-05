@@ -13,6 +13,11 @@ export const MESSAGE_AUTHORS = Object.freeze({
   PARTNER: 'partner'
 })
 
+export const PHOTO_FRAME_SHAPES = Object.freeze({
+  TALL: 'tall',
+  SQUARE: 'square'
+})
+
 export const SLIDE_THEMES = Object.freeze({
   ROSE: 'rose',
   NIGHT: 'night',

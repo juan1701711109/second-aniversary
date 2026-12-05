@@ -1,6 +1,6 @@
 <template>
   <div class="slide photo-slide">
-    <div class="photo-slide__frame">
+    <div class="photo-slide__frame" :class="{ 'photo-slide__frame--square': isSquareFrame }">
       <img
         v-if="!hasImageFailed"
         class="photo-slide__image"
@@ -21,9 +21,10 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
+import { PHOTO_FRAME_SHAPES } from '../../constants/slideTypes'
 
-defineProps({
+const props = defineProps({
   slide: {
     type: Object,
     required: true
@@ -31,6 +32,8 @@ defineProps({
 })
 
 const hasImageFailed = ref(false)
+
+const isSquareFrame = computed(() => props.slide.frameShape === PHOTO_FRAME_SHAPES.SQUARE)
 
 const markImageAsFailed = () => {
   hasImageFailed.value = true
@@ -57,6 +60,11 @@ const markImageAsFailed = () => {
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   transform: rotate(-2deg);
   animation: frame-in 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+.photo-slide__frame--square {
+  flex: none;
+  aspect-ratio: 1 / 1;
 }
 
 .photo-slide__image {
@@ -92,6 +100,7 @@ const markImageAsFailed = () => {
   font-size: 1.7rem;
   font-weight: 800;
   line-height: 1.15;
+  text-wrap: balance;
 }
 
 .photo-slide__date {
