@@ -105,6 +105,14 @@ export const STORY_SLIDES = [
       'Guardo en un rincón muy especial de mi corazón los cumpleaños que me has celebrado incluso siendo amigos'
   },
   {
+    id: 'picnic',
+    type: SLIDE_TYPES.PHOTO_PAIR,
+    theme: SLIDE_THEMES.NIGHT,
+    photos: ['/photos/picnic-card.jpg', '/photos/picnic-view.jpg'],
+    caption: 'Acá me diste una sorpresa muy linda con el picnic, lo disfuté demasiado y vimos un ovni 🛸',
+    subtitle: '(También fue cuando pensé por primera vez en conseguir carrito para nuestras aventuras)'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
