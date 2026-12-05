@@ -227,11 +227,24 @@ export const STORY_SLIDES = [
     text: 'Gracias por estos dos años. Vamos por muchos más.'
   },
   {
+    id: 'thank-you',
+    type: SLIDE_TYPES.TEXT,
+    theme: SLIDE_THEMES.ROSE,
+    duration: 13000,
+    lines: [
+      'Gracias por regalarme tantos momentos a tu lado, y los que quedan,',
+      'no me veo sin estar a tu lado,',
+      'no hay día que no me despierte feliz de saber que te tengo conmigo,',
+      'y no hay noche que me acueste queriendo ya verte otra vez,',
+      'gracias por estos dos años y lo que nos queda juntos ❤️'
+    ]
+  },
+  {
     id: 'next-destination',
     type: SLIDE_TYPES.SCRATCH,
     theme: SLIDE_THEMES.NIGHT,
     eyebrow: 'Una última sorpresa',
-    title: 'Nuestro próximo destino',
+    title: 'Nuestra proxima chocoaventura',
     hint: 'Rasca con el dedo para descubrirlo 👆',
     prize: {
       emoji: '✈️',
