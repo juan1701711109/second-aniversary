@@ -36,13 +36,14 @@ export const STORY_SLIDES = [
     caption: 'Nuestra primera chocoaventura'
   },
   {
-    id: 'trips',
-    type: SLIDE_TYPES.STAT,
+    id: 'moments-and-places',
+    type: SLIDE_TYPES.TEXT,
     theme: SLIDE_THEMES.GOLD,
-    eyebrow: 'Juntos descubrimos',
-    value: 12,
-    unit: 'lugares nuevos',
-    caption: 'Y los que nos faltan.'
+    duration: 9000,
+    lines: [
+      'Hemos vivido muchos momentos juntos y conocido muchos lugares,',
+      'pero son pocos para todo lo que quiero vivir a tu lado.'
+    ]
   },
   {
     id: 'favorite-photo',

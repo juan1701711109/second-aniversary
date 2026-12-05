@@ -3,6 +3,7 @@ export const SLIDE_TYPES = Object.freeze({
   PHOTO: 'photo',
   MESSAGES: 'messages',
   STAT: 'stat',
+  TEXT: 'text',
   OUTRO: 'outro',
   SCRATCH: 'scratch'
 })
