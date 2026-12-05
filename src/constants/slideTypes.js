@@ -18,7 +18,8 @@ export const MESSAGE_AUTHORS = Object.freeze({
 export const PHOTO_FRAME_SHAPES = Object.freeze({
   TALL: 'tall',
   SQUARE: 'square',
-  WIDE: 'wide'
+  WIDE: 'wide',
+  FIT: 'fit'
 })
 
 export const SLIDE_THEMES = Object.freeze({

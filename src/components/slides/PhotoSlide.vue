@@ -15,6 +15,7 @@
     <div class="photo-slide__text">
       <p v-if="slide.eyebrow" class="photo-slide__eyebrow">{{ slide.eyebrow }}</p>
       <h2 class="photo-slide__caption">{{ slide.caption }}</h2>
+      <p v-if="slide.subtitle" class="photo-slide__subtitle">{{ slide.subtitle }}</p>
       <p v-if="slide.date" class="photo-slide__date">{{ slide.date }}</p>
     </div>
   </div>
@@ -75,6 +76,15 @@ const markImageAsFailed = () => {
   aspect-ratio: 4 / 3;
 }
 
+.photo-slide__frame--fit {
+  background: #060606;
+}
+
+.photo-slide__frame--fit .photo-slide__image {
+  object-fit: contain;
+  animation: none;
+}
+
 .photo-slide__image {
   width: 100%;
   height: 100%;
@@ -109,6 +119,14 @@ const markImageAsFailed = () => {
   font-weight: 800;
   line-height: 1.15;
   text-wrap: balance;
+}
+
+.photo-slide__subtitle {
+  margin-top: 10px;
+  color: var(--color-text-soft);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .photo-slide__date {

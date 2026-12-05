@@ -113,6 +113,17 @@ export const STORY_SLIDES = [
     subtitle: '(También fue cuando pensé por primera vez en conseguir carrito para nuestras aventuras)'
   },
   {
+    id: 'first-year',
+    type: SLIDE_TYPES.PHOTO,
+    theme: SLIDE_THEMES.ROSE,
+    duration: 9000,
+    photo: '/photos/our-love-story.jpg',
+    frameShape: PHOTO_FRAME_SHAPES.FIT,
+    caption: 'Nuestro primer añito,',
+    subtitle:
+      'tantos momentos tan especiales en tan poco tiempo, no me voy a cansar nunca de agradecerte por lo feliz que me haces y lo bonitos que haces mis dias TE AMO MUCHO'
+  },
+  {
     id: 'favorite-photo',
     type: SLIDE_TYPES.PHOTO,
     theme: SLIDE_THEMES.ROSE,
