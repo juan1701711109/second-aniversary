@@ -1,6 +1,6 @@
 <template>
   <div class="slide photo-slide">
-    <div class="photo-slide__frame" :class="{ 'photo-slide__frame--square': isSquareFrame }">
+    <div class="photo-slide__frame" :class="frameShapeClass">
       <img
         v-if="!hasImageFailed"
         class="photo-slide__image"
@@ -33,7 +33,10 @@ const props = defineProps({
 
 const hasImageFailed = ref(false)
 
-const isSquareFrame = computed(() => props.slide.frameShape === PHOTO_FRAME_SHAPES.SQUARE)
+const frameShapeClass = computed(() => {
+  const frameShape = props.slide.frameShape ?? PHOTO_FRAME_SHAPES.TALL
+  return `photo-slide__frame--${frameShape}`
+})
 
 const markImageAsFailed = () => {
   hasImageFailed.value = true
@@ -65,6 +68,11 @@ const markImageAsFailed = () => {
 .photo-slide__frame--square {
   flex: none;
   aspect-ratio: 1 / 1;
+}
+
+.photo-slide__frame--wide {
+  flex: none;
+  aspect-ratio: 4 / 3;
 }
 
 .photo-slide__image {
